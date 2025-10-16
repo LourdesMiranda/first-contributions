@@ -23,6 +23,7 @@
 - [Melanie Baker] (https://github.com/Melanie-J-Baker)
 - [Viraj Dhamnaskar](https://github.com/Rootvikk)
 - [Mariana Mota](https://github.com/eumarianamota)
+- [Lourdes Miranda](https://github.com/LourdesMiranda)
 - [marco rossi] (https://github.com/Willy00blu)
 - [Narendra Singh](https://github.com/niksbanna)
 - [Luke Oliver] ()
